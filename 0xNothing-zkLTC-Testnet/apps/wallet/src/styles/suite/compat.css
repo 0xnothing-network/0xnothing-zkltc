@@ -42,9 +42,9 @@
   .w-root[data-theme="light"] {
     --w-compat-accent-rgb: 14, 17, 22;
     --w-compat-text-1-rgb: 14, 17, 22;
-    --w-compat-positive-rgb: 15, 138, 85;
-    --w-compat-negative-rgb: 214, 51, 74;
-    --w-compat-warning-rgb: 183, 121, 31;
+    --w-compat-positive-rgb: 11, 122, 75;
+    --w-compat-negative-rgb: 196, 42, 64;
+    --w-compat-warning-rgb: 148, 97, 16;
     --w-compat-surface-1-rgb: 255, 255, 255;
     --fi-green-hover: #0e1116;
     --w-primary-hover: #2e3136;
