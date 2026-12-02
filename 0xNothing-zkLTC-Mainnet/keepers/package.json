@@ -1,0 +1,13 @@
+{
+  "name": "0xnothing-zkltc-mainnet-keepers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "keeper": "node keeper.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "viem": "2.57.16"
+  }
+}

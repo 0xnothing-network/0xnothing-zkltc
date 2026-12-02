@@ -1,0 +1,9 @@
+{
+  "chainId": null,
+  "rpcUrl": null,
+  "n": null,
+  "rewardStaking": null,
+  "oracleCheckIntervalSeconds": 300,
+  "stakingSyncIntervalSeconds": 86400,
+  "maxGasPriceGwei": null
+}

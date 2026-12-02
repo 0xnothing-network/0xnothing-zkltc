@@ -1,0 +1,16 @@
+{
+  "network": "litvm",
+  "factoryAddress": null,
+  "gaugeFactoryAddress": null,
+  "nbtcVaultAddress": null,
+  "nethVaultAddress": null,
+  "lendingPoolAddress": null,
+  "nAddress": null,
+  "startBlock": null,
+  "factoryStartBlock": null,
+  "gaugeFactoryStartBlock": null,
+  "nbtcVaultStartBlock": null,
+  "nethVaultStartBlock": null,
+  "lendingPoolStartBlock": null,
+  "deploymentName": "zeroxfi-mainnet"
+}

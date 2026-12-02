@@ -9,6 +9,8 @@ Bản chuẩn bị cho mainnet, sinh từ bộ testnet v3 đang chạy (`../0xNo
 | `contracts/` | Core v3: OracleRouter, N, FeeSplitter, RewardStaking, OwnerTreasury, 0xPump + graduation, 0xPixel V2 + marketplace N. Thêm `src/oracle/DIAOracleAdapter.sol`: adapter DIA có giới hạn giá, mainnet tự deploy. |
 | `0xFi/contracts/` | 0xFi v3: factory/router V2, gauge, graduation adapter/controller, lending V2, synth, LP locker, metadata registry, WzkLTC. |
 | `config/mainnet.env.example` | Các biến môi trường mà script cần. Không có giá trị mặc định nào. |
+| `config/network.mainnet.json`, `apps-config/` | Cấu hình mainnet cho web, ví, subgraph và keeper, sinh bởi `scripts/build-app-config.mjs` từ file network và hai manifest. Nhiều giá trị còn trống hoặc đang đoán: xem `apps-config/README.md`. |
+| `keepers/` | Keeper `clearOracleFailure` và `RewardStaking.sync`/`releaseSurplus`. |
 | `docs/AUDIT_2026-11.md` | Báo cáo đợt audit nội bộ tháng 11/2026: 29 phát hiện, cách sửa, bảng quyền quản trị, những gì còn lại. |
 
 Chỉ những contract mà script deploy v3 thực sự dùng mới được sao chép. Các bản cũ v1/v2 không có ở đây. OpenZeppelin dùng chung bản vendored trong `../0xNothing-zkLTC-Testnet/0xFi/contracts/lib`.

@@ -1,0 +1,9 @@
+{
+  "_note": "The testnet subgraph hardcodes its sources in subgraph.yaml. Mainnet has one collection (Pixel V2) and the marketplace with listing epochs and offerIdOf, so the ABI and handlers must be updated before deploying.",
+  "network": "litvm",
+  "marketplaceAddress": null,
+  "pixelAddress": null,
+  "startBlock": null,
+  "deploymentName": "pixel-n-market-mainnet",
+  "deploymentVersion": "1.0.0"
+}
