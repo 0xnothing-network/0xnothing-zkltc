@@ -1,0 +1,19 @@
+{
+  "network": "litvm",
+  "chainId": null,
+  "rpcUrl": null,
+  "contractAddress": null,
+  "startBlock": null,
+  "deploymentName": "zeroxpump-mainnet",
+  "deploymentVersion": "1.0.0",
+  "deploymentTag": "untagged",
+  "goldskySupported": true,
+  "approvedNetworks": [
+    "litvm"
+  ],
+  "graduationPolicy": {
+    "mode": "controller-active",
+    "controllerAddress": null,
+    "adapterAddress": null
+  }
+}

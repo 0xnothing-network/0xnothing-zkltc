@@ -1,0 +1,34 @@
+{
+  "_note": "Mainnet twin of apps/wallet/src/config/chain.ts, networks.ts (LITVM_NETWORK) and contracts.ts. No Pixel Classic collection and no legacy marketplace on mainnet.",
+  "network": {
+    "id": null,
+    "name": "LitVM",
+    "chainId": null,
+    "rpcUrl": null,
+    "explorerUrl": null,
+    "nativeCurrency": {
+      "name": "zkLTC",
+      "symbol": "zkLTC",
+      "decimals": 18
+    },
+    "builtin": true
+  },
+  "multicall3": "0xca11bde05977b3631167028862be2a173976ca11",
+  "contracts": {
+    "n": null,
+    "wzkltc": null,
+    "nbtc": null,
+    "neth": null,
+    "dexFactory": null,
+    "dexRouter": null,
+    "lendingPool": null,
+    "rewardStaking": null,
+    "nOracleAdapter": null,
+    "diaLtcFeed": null,
+    "pumpFactory": null,
+    "pixelNft": null,
+    "nMarketplace": null
+  },
+  "fiDeploymentBlock": null,
+  "pixelStartBlock": null
+}

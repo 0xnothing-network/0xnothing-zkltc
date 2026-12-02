@@ -7,6 +7,8 @@
     "clean:generated": "node scripts/clean-generated.mjs",
     "clean:generated:dry": "node scripts/clean-generated.mjs --dry-run",
     "test:tooling": "node --test scripts/test/*.test.mjs",
+    "test:mainnet:tooling": "node --test 0xNothing-zkLTC-Mainnet/scripts/test/*.test.mjs 0xNothing-zkLTC-Mainnet/keepers/test/*.test.mjs && node 0xNothing-zkLTC-Mainnet/scripts/build-app-config.mjs --check",
+    "build:mainnet:app-config": "node 0xNothing-zkLTC-Mainnet/scripts/build-app-config.mjs",
     "dev": "npm --prefix 0xNothing-zkLTC-Testnet/apps/web run dev -- --port 3300",
     "build:web": "npm --prefix 0xNothing-zkLTC-Testnet/apps/web run build",
     "lint:web": "npm --prefix 0xNothing-zkLTC-Testnet/apps/web run lint",
@@ -25,6 +27,6 @@
     "check:nusd-subgraph": "npm --prefix 0xNothing-zkLTC-Testnet/subgraphs/0xpixel-nusd-market run check",
     "check:fi:scripts": "npm --prefix 0xNothing-zkLTC-Testnet/0xFi run check:scripts",
     "check:fi": "npm --prefix 0xNothing-zkLTC-Testnet/0xFi run build",
-    "verify": "npm run test:tooling && npm run test:web && npm run test:contracts && npm run check:nusd-subgraph && npm run check:pump-subgraphs && npm run check:fi && npm run verify:wallet"
+    "verify": "npm run test:tooling && npm run test:mainnet:tooling && npm run test:web && npm run test:contracts && npm run check:nusd-subgraph && npm run check:pump-subgraphs && npm run check:fi && npm run verify:wallet"
   }
 }

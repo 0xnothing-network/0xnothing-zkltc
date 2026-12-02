@@ -1,0 +1,69 @@
+{
+  "_readme": "Mainnet inputs that the deploy manifests do not carry. Every value listed in _status as 'unknown' or 'guess' must be confirmed before launch; `node scripts/build-app-config.mjs --strict` refuses to run until _status lists nothing. Contract addresses are not here: they come from contracts/deployments/mainnet-core.json and 0xFi/contracts/deployments/mainnet-fi.json.",
+  "_status": {
+    "chain.chainId": "unknown",
+    "chain.rpcUrl": "unknown",
+    "chain.wsUrls": "unknown",
+    "chain.explorerUrl": "unknown",
+    "chain.name": "guess",
+    "chain.multicall3": "guess: the usual deterministic Multicall3 address; check eth_getCode on mainnet",
+    "web.appUrl": "guess: every domain in apps/web/wrangler.jsonc serves testnet today",
+    "goldsky.network": "guess: Goldsky's slug for LitVM mainnet; testnet is 'liteforge'",
+    "goldsky.projectId": "guess: the testnet project, reused",
+    "oracleParams.feedHeartbeatSeconds": "guess: from the testnet LiteForge feed (longest gap 20,186 s); DIA must publish the mainnet value",
+    "oracleParams.feedDeviationBps": "guess: testnet saw up to 144 bps between two updates; DIA must publish the mainnet value",
+    "oracleParams.mintMaxPriceAgeSeconds": "guess: set to the guessed heartbeat",
+    "oracleParams.oracleMaxAgeSeconds": "guess: heartbeat plus one hour",
+    "oracleParams.mintFeeBps": "guess: set to the guessed deviation",
+    "oracleParams.redeemFeeBps": "guess: set to the guessed deviation",
+    "oracleParams.mintLimitPerHourN": "guess: a quarter of the 100,000 maximum"
+  },
+  "chain": {
+    "chainId": null,
+    "name": "LitVM",
+    "rpcUrl": null,
+    "wsUrls": [],
+    "explorerUrl": null,
+    "explorerName": "LitVM Explorer",
+    "multicall3": "0xca11bde05977b3631167028862be2a173976ca11",
+    "nativeCurrency": { "name": "zkLTC", "symbol": "zkLTC", "decimals": 18 }
+  },
+  "web": {
+    "appUrl": "https://0xnothing.app",
+    "fiPath": "/0xFi",
+    "synthRiskActionsEnabled": true,
+    "lendingRiskActionsEnabled": true
+  },
+  "goldsky": {
+    "network": "litvm",
+    "projectId": "project_cmqmpust19i8v01t595z8hpq4",
+    "subgraphs": {
+      "fi": { "name": "zeroxfi-mainnet", "version": "1.0.0" },
+      "pump": { "name": "zeroxpump-mainnet", "version": "1.0.0" },
+      "nMarket": { "name": "pixel-n-market-mainnet", "version": "1.0.0" }
+    }
+  },
+  "oracleParams": {
+    "_envNames": {
+      "feedHeartbeatSeconds": "MAINNET_FEED_HEARTBEAT_SECONDS",
+      "feedDeviationBps": "MAINNET_FEED_DEVIATION_BPS",
+      "mintMaxPriceAgeSeconds": "MAINNET_MINT_MAX_PRICE_AGE_SECONDS",
+      "oracleMaxAgeSeconds": "MAINNET_ORACLE_MAX_AGE_SECONDS",
+      "mintFeeBps": "MAINNET_MINT_FEE_BPS",
+      "redeemFeeBps": "MAINNET_REDEEM_FEE_BPS",
+      "mintLimitPerHourN": "MAINNET_MINT_LIMIT_PER_HOUR_N"
+    },
+    "feedHeartbeatSeconds": 21600,
+    "feedDeviationBps": 100,
+    "mintMaxPriceAgeSeconds": 21600,
+    "oracleMaxAgeSeconds": 25200,
+    "mintFeeBps": 100,
+    "redeemFeeBps": 100,
+    "mintLimitPerHourN": 25000
+  },
+  "keeper": {
+    "oracleCheckIntervalSeconds": 300,
+    "stakingSyncIntervalSeconds": 86400,
+    "maxGasPriceGwei": null
+  }
+}

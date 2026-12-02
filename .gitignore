@@ -71,3 +71,4 @@ deployments/**/latest.local.json
 # --- Local media and browser-automation scratch (large, never part of the app) ---
 /output/
 /.playwright-mcp/
+0xNothing-zkLTC-Mainnet/apps-config/rehearsal/
