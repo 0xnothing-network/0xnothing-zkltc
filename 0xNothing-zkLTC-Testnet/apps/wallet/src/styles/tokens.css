@@ -17,7 +17,9 @@
   --line-strong: #2f353c;
   --text-1: #f2f4f6;
   --text-2: #a9b0b9;
-  --text-3: #7d8590;
+  --text-3: #848c97;
+  /* Selected segment of every segmented control. */
+  --seg-on: var(--surface-3);
 
   /* Shared status */
   --positive: #3dd68c;
@@ -95,11 +97,12 @@
   --line-strong: #cdd2d8;
   --text-1: #0e1116;
   --text-2: #48505a;
-  --text-3: #69717b;
-  --positive: #0f8a55;
-  --negative: #d6334a;
-  --warning: #b7791f;
-  --info: #3e6fe0;
+  --text-3: #626a74;
+  --seg-on: #ffffff;
+  --positive: #0b7a4b;
+  --negative: #c42a40;
+  --warning: #946110;
+  --info: #3360d0;
   --edge-highlight: inset 0 1px 0 rgba(255, 255, 255, .9);
   --accent-hub: #0e1116;
   --accent-pump: #9be27a;
